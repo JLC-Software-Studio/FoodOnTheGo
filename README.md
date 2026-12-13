@@ -1,6 +1,6 @@
 # FoodOnTheGo
 
-Proyecto de fin de grado de DAM (2024–2025) de JLC Software Studio: aplicación Android de pedidos de comida a domicilio. Este repositorio contiene el código original de Android Studio, recursos de interfaz y pruebas, con las modificaciones de privacidad descritas abajo. La antigua página auxiliar de eliminación de cuentas está despublicada; su historial queda en un repositorio separado.
+Proyecto de fin de grado (TFG) de JLC Software Studio: aplicación Android de pedidos de comida a domicilio. Este repositorio contiene el código original de Android Studio, recursos de interfaz y pruebas, con las modificaciones de privacidad descritas abajo. La antigua página auxiliar de eliminación de cuentas está despublicada; su historial queda en un repositorio separado.
 
 ## Abrir el proyecto
 
