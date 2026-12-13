@@ -1,6 +1,6 @@
 # FoodOnTheGo
 
-Proyecto de fin de grado de DAM (2024–2025) de JLC Software Studio: aplicación Android de pedidos de comida a domicilio. Este repositorio privado contiene el código original de Android Studio, recursos de interfaz y pruebas, con las modificaciones de privacidad descritas abajo. La antigua página auxiliar de eliminación de cuentas está despublicada; su historial queda en un repositorio separado.
+Proyecto de fin de grado de DAM (2024–2025) de JLC Software Studio: aplicación Android de pedidos de comida a domicilio. Este repositorio contiene el código original de Android Studio, recursos de interfaz y pruebas, con las modificaciones de privacidad descritas abajo. La antigua página auxiliar de eliminación de cuentas está despublicada; su historial queda en un repositorio separado.
 
 ## Abrir el proyecto
 
@@ -18,4 +18,4 @@ Proyecto de fin de grado de DAM (2024–2025) de JLC Software Studio: aplicació
 - Los canales de ayuda quedan desactivados hasta configurar contactos públicos del proyecto en `support_email` y `support_whatsapp`. Las pruebas usan datos ficticios y dominios reservados.
 - La configuración local del SDK y del JDK se mantiene fuera de Git. No copies ninguna credencial usada en el proyecto histórico.
 
-El código conserva los créditos originales de autoría. Antes de plantear distribución pública, revisa las licencias y permisos de las dependencias, recursos y marcas.
+El código conserva los créditos originales de autoría. Que el repositorio sea visible no implica una licencia de reutilización. Las dependencias, recursos y marcas conservan sus propios términos.
