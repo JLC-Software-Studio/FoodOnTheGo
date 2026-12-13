@@ -1,0 +1,124 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Sección Inicio -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/inicio"
+            android:title="@string/nav_home"/>
+    </group>
+
+    <!-- Sección Tienda -->
+    <item android:title="@string/nav_section_shop">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_offers"
+                    android:icon="@drawable/ofertas"
+                    android:title="@string/nav_offers"/>
+                <item
+                    android:id="@+id/nav_orders"
+                    android:icon="@drawable/pedidos"
+                    android:title="@string/nav_orders"/>
+            </group>
+        </menu>
+    </item>
+
+    <!-- Sección Cuenta -->
+    <item android:title="@string/nav_section_account">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_profile"
+                    android:icon="@drawable/usuario"
+                    android:title="@string/nav_profile"/>
+                <item
+                    android:id="@+id/nav_empresa"
+                    android:icon="@drawable/empresa"
+                    android:title="@string/nav_empresa"/>
+            </group>
+        </menu>
+    </item>
+
+    <!-- Sección Ayuda -->
+    <item android:title="@string/nav_section_help">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_help"
+                    android:icon="@drawable/ayuda"
+                    android:title="@string/nav_help"/>
+            </group>
+        </menu>
+    </item>
+
+    <!-- Sección Administrador -->
+    <item android:id="@+id/nav_admin_section" android:title="Panel de Administrador">
+        <menu>
+            <item
+                android:id="@+id/nav_ver_usuarios"
+                android:icon="@drawable/usuarios_admin"
+                android:title="Ver Usuarios" />
+            <item
+                android:id="@+id/nav_ver_ventas"
+                android:icon="@drawable/ventas_admin"
+                android:title="Ventas Totales" />
+            <item
+                android:id="@+id/nav_ver_pedidos"
+                android:icon="@drawable/pedidos_admin"
+                android:title="Últimos Pedidos" />
+            <item
+                android:id="@+id/nav_gestionar_ofertas"
+                android:icon="@drawable/oferta_admin"
+                android:title="Gestionar Ofertas" />
+            <item
+                android:id="@+id/nav_gestionar_empleados"
+                android:title="Gestionar Empleados"
+                android:icon="@drawable/empleado" />
+        </menu>
+    </item>
+
+    <!-- Sección Empleado -->
+    <item android:id="@+id/nav_empleado_section" android:title="Panel de Empleado">
+        <menu>
+            <item
+                android:id="@+id/nav_ver_pedidos2"
+                android:icon="@drawable/pedidos_admin"
+                android:title="Últimos Pedidos" />
+
+            <item
+                android:id="@+id/nav_gestionar_ofertas2"
+                android:icon="@drawable/oferta_admin"
+                android:title="Gestionar Ofertas" />
+
+        </menu>
+    </item>
+
+    <!-- Sección Miscelánea -->
+    <item android:title="@string/nav_section_misc">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_logout"
+                    android:icon="@drawable/logout"
+                    android:title="@string/nav_logout"/>
+                <item
+                    android:id="@+id/nav_terms_conditions"
+                    android:icon="@drawable/terminos"
+                    android:title="@string/nav_terms_conditions"/>
+                <item
+                    android:id="@+id/guia_uso"
+                    android:icon="@drawable/guia"
+                    android:title="@string/guia_uso"/>
+                <item
+                    android:id="@+id/nav_privacy_policy"
+                    android:icon="@drawable/privacidad"
+                    android:title="@string/nav_privacy_policy"/>
+                <item
+                    android:id="@+id/nav_legal_notice"
+                    android:icon="@drawable/aviso"
+                    android:title="@string/nav_legal_notice"/>
+            </group>
+        </menu>
+    </item>
+</menu>

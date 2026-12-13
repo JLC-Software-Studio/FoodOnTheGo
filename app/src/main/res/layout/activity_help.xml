@@ -1,0 +1,40 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/vanilla_yellow">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="En caso de incidencia, mejora, sugerencia o error, por favor póngase en contacto con el desarrollador a través de: "
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/email_contact"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/support_email_label"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:padding="8dp"
+        android:drawableLeft="@drawable/email"
+        android:drawablePadding="8dp"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <TextView
+        android:id="@+id/whatsapp_contact"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/support_whatsapp_label"
+        android:textColor="@color/green"
+        android:textSize="18sp"
+        android:padding="8dp"
+        android:drawableLeft="@drawable/whatsapp"
+        android:drawablePadding="8dp"
+        android:clickable="true"
+        android:focusable="true" />
+</LinearLayout>

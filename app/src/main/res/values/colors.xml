@@ -1,0 +1,26 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="orange">#f35637</color>
+    <color name="statusBarColor">#f35637</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#D3D3D3</color>
+    <color name="primary_color">#FF5722</color>
+    <color name="dark_gray">#424242</color>
+    <color name="medium_gray">#757575</color>
+    <color name="blue_gray">#607D8B</color>
+    <color name="light_blue">#03A9F4</color>
+    <color name="light_green">#8BC34A</color>
+    <color name="teal">#009688</color>
+    <color name="amber">#FFC107</color>
+    <color name="vanilla_yellow">#FFFACD</color>
+    <color name="orange_clear">#FFAA01</color>
+    <color name="primary_text_color">#333333</color>
+    <color name="secondary_text_color">#757575</color>
+    <color name="primary_button_color">#FF5722</color>
+    <color name="background_color">#FFFACD</color>
+    <!-- Colores adicionales para NavigationView -->
+    <color name="nav_item_text_color">#000000</color>
+    <color name="nav_item_background">#FFFACD</color>
+    <!-- Color para WhatsApp -->
+    <color name="green">#25D366</color>
+</resources>

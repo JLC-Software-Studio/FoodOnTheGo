@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_cart"
+        android:title="Carrito"
+        android:icon="@drawable/carrito"
+        app:showAsAction="always"
+        app:actionLayout="@layout/carrito_cantidad" />
+</menu>

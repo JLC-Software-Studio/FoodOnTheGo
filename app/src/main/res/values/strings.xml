@@ -1,0 +1,173 @@
+<resources>
+    <string name="app_name">FoodOnTheGo</string>
+    <string name="navigation_drawer_open">Abrir menú de navegación</string>
+    <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+    <string name="carrito_icono">carrito</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_offers">Ofertas</string>
+    <string name="nav_orders">Mis Pedidos</string>
+    <string name="nav_profile">Mi Cuenta</string>
+    <string name="nav_empresa">FoodOnTheGo</string>
+    <string name="nav_logout">Cerrar Sesión</string>
+    <string name="product_image">Imagen del articulos</string>
+
+    <color name="amarillo_editar">#FFA000</color>
+    <color name="rojo_eliminar">#D32F2F</color>
+    <string name="haz_clic_para_editar">Haz clic para editar</string>
+    <string name="haz_clic_para_eliminar">Haz clic para eliminar</string>
+    <string name="lista_usuarios_registrados">Lista de Usuarios Registrados</string>
+    <string name="editar_usuario">Editar Usuario</string>
+    <string name="eliminar_usuario">Eliminar Usuario</string>
+    <string name="estas_seguro_eliminar_usuario">¿Está seguro de que desea eliminar a %1$s?</string>
+    <string name="usuario_eliminado">Usuario eliminado: %1$s</string>
+    <string name="usuario_actualizado">Usuario actualizado: %1$s</string>
+    <!-- Nuevos títulos de sección -->
+    <string name="nav_section_shop">Tienda</string>
+    <string name="nav_section_account">Cuenta</string>
+    <string name="nav_section_misc">Miscelánea</string>
+    <string name="nav_section_help">Ayuda</string>
+    <string name="nav_help">Ayuda</string>
+    <string name="guia_uso">Guía de Uso</string>
+    <string name="nav_terms_conditions">Términos y Condiciones</string>
+    <string name="nav_privacy_policy">Política de Privacidad</string>
+    <string name="nav_legal_notice">Aviso Legal</string>
+    <string name="terms_conditions_text">Términos y Condiciones de Uso
+
+1. Introducción
+Bienvenido a FoodOnTheGo. Al usar nuestra aplicación, aceptas cumplir con los términos y condiciones establecidos en este documento.
+
+2. Uso de la Aplicación
+La aplicación FoodOnTheGo está destinada a facilitar la compra de comida para llevar. No está permitido utilizar la aplicación para actividades ilegales o no autorizadas.
+
+3. Registro de Usuarios
+Para utilizar ciertos servicios, debes registrarte proporcionando información veraz y actualizada. Eres responsable de mantener la confidencialidad de tu cuenta.
+
+4. Precios y Pagos
+Todos los precios están expresados en euros. Los pagos deben realizarse a través de los métodos disponibles en la aplicación. Nos reservamos el derecho de modificar los precios en cualquier momento.
+
+5. Políticas de Devolución y Reembolso
+No se aceptan devoluciones de articulos alimenticios. Los reembolsos se manejarán caso por caso en función de la situación particular.
+
+6. Propiedad Intelectual
+Todo el contenido de la aplicación, incluidos textos, imágenes y logotipos, es propiedad de FoodOnTheGo y está protegido por las leyes de propiedad intelectual.
+
+7. Modificaciones de los Términos
+FoodOnTheGo puede modificar estos términos en cualquier momento. Las modificaciones serán efectivas una vez publicadas en la aplicación.
+
+8. Contacto
+Si tienes alguna pregunta sobre estos términos, por favor contacta con el desarrollador a través del canal de soporte configurado.
+</string>
+
+    <string name="privacy_policy_text">Política de Privacidad
+
+1. Información Recopilada
+Recopilamos información personal que proporcionas al registrarte y utilizar nuestra aplicación, como tu nombre, dirección de correo electrónico y número de teléfono.
+
+2. Uso de la Información
+La información recopilada se utiliza para procesar tus pedidos, mejorar nuestros servicios y comunicarnos contigo.
+
+3. Compartir Información
+No compartimos tu información personal con terceros, excepto cuando sea necesario para procesar tu pedido o cuando lo exija la ley.
+
+4. Seguridad
+Implementamos medidas de seguridad para proteger tu información personal. Sin embargo, no podemos garantizar la seguridad absoluta de la información transmitida a través de Internet.
+
+5. Derechos del Usuario
+Tienes derecho a acceder, corregir o eliminar tu información personal. Puedes ejercer estos derechos contactándonos a través del canal de soporte configurado.
+
+6. Cambios en la Política de Privacidad
+Podemos actualizar nuestra política de privacidad periódicamente. Te notificaremos cualquier cambio significativo a través de la aplicación.
+
+7. Contacto
+Si tienes preguntas sobre nuestra política de privacidad, contáctanos a través del canal de soporte configurado.
+</string>
+
+    <string name="legal_notice_text">Aviso Legal
+
+1. Información General
+FoodOnTheGo es una aplicación propiedad de Jose Luis Cabañas Cabañas, con domicilio en Calle Princesa Número 12, Jerez de la Frontera, y CIF B13829940.
+
+2. Propiedad Intelectual
+Todos los contenidos, marcas, logotipos y demás elementos de propiedad intelectual mostrados en la aplicación son propiedad de Jose Luis Cabañas Cabañas o de sus respectivos propietarios.
+
+3. Limitación de Responsabilidad
+FoodOnTheGo no se hace responsable de los daños o perjuicios que puedan derivarse del uso de la aplicación, incluyendo pero no limitándose a errores técnicos, interrupciones del servicio o virus informáticos.
+
+4. Enlaces a Terceros
+La aplicación puede contener enlaces a sitios web de terceros. No tenemos control sobre el contenido de estos sitios y no asumimos ninguna responsabilidad por ellos.
+
+5. Legislación Aplicable
+Este aviso legal se rige por la legislación española. Cualquier disputa que surja en relación con el uso de la aplicación será sometida a la jurisdicción de los tribunales de Jerez de la Frontera.
+
+6. Contacto
+Para cualquier consulta relacionada con este aviso legal, por favor contáctanos a través del canal de soporte configurado.
+</string>
+
+<string name="guia_uso_text">
+    FoodOnTheGo es una aplicación dedicada a la entrega de comida a domicilio, desarrollada por Jose Luis Cabañas Cabañas. Esta guía de uso te ayudará a navegar y utilizar las funciones principales de la aplicación.
+
+Registro e Inicio de Sesión
+
+Si eres un nuevo usuario, deberás registrarte con tu nombre, email, y crear una contraseña. Una vez registrado, podrás iniciar sesión con tus credenciales.
+Si olvidas tu contraseña, utiliza la opción de recuperación que te enviará un enlace a tu correo electrónico.
+Menú de Navegación
+
+Ofertas: Accede a las ofertas especiales y articulos en promoción.
+Pedidos: Consulta el estado de tus pedidos anteriores o realiza uno nuevo.
+Perfil: Revisa y edita tu información personal, como dirección de entrega o métodos de pago.
+Empresa: Aquí podrás conocer más sobre FoodOnTheGo y nuestra visión.
+Ayuda: Contacta con el soporte vía WhatsApp o correo electrónico para cualquier consulta.
+Realización de Pedidos
+
+Selecciona los articulos que desees agregar al carrito.
+Revisa los detalles del pedido, incluyendo el total y posibles descuentos.
+Selecciona tu método de pago (tarjeta, PayPal o efectivo) y confirma tu dirección de entrega.
+Una vez confirmado el pago, recibirás un ticket en PDF con los detalles de tu pedido.
+Métodos de Pago
+
+Tarjeta: Introduce los 16 dígitos de tu tarjeta para realizar el pago.
+PayPal: Redirige a la página de PayPal para completar el pago.
+Efectivo: Elige pagar en efectivo al momento de la entrega.
+Descuentos y Promociones
+Si tienes un código de descuento, ingrésalo en el campo correspondiente antes de finalizar tu pedido para obtener un descuento aplicable.
+
+Generación de Ticket en PDF
+
+Después de finalizar el pedido, se generará automáticamente un ticket de compra en formato PDF con los detalles del mismo.
+Ayuda en Línea
+
+Para acceder a la ayuda en línea, ve a la sección de "Ayuda" en el menú de navegación. Desde ahí, podrás contactar con nuestro equipo de soporte a través de WhatsApp o email en caso de dudas o problemas.
+Consulta y Edición de Datos
+
+En la sección de "Perfil", puedes modificar tus datos personales, dirección de entrega y preferencias de pago en cualquier momento.
+Informes y Consultas
+
+Puedes consultar informes y detalles de tus pedidos anteriores en la sección de "Pedidos". También puedes generar un resumen de tus compras en formato PDF.</string>
+
+    <string name="empresa">
+    ¡Bienvenido/a a FoodOnTheGo!\n\n
+    FoodOnTheGo es una app dedicada a ofrecer el mejor servicio de entrega de comida a domicilio.
+    Nuestra misión es proporcionar a nuestros clientes una experiencia culinaria excepcional,
+    con una amplia variedad de articulos y un servicio de entrega rápido y eficiente.\n\n
+    Nos enorgullece trabajar con los mejores restaurantes y chefs para asegurarnos de que recibas
+    los platos más deliciosos en la comodidad de tu hogar. ¡Gracias por elegir FoodOnTheGo!\n\n
+    Nuestro equipo está compuesto por profesionales apasionados por la gastronomía y el servicio al cliente.
+    Nos esforzamos cada día por ofrecer la mejor experiencia posible a nuestros clientes.\n\n
+    Visión:\n
+    Ser la plataforma líder en entrega de comida, reconocida por nuestra calidad, velocidad y atención al cliente.\n\n
+    Valores:\n
+    - Compromiso con la calidad\n
+    - Servicio al cliente excepcional\n
+    - Innovación continua\n
+    - Sostenibilidad y responsabilidad social\n\n
+    ¡Esperamos que disfrutes de tu experiencia con FoodOnTheGo!
+</string>
+
+    <string name="password_recovery_unavailable">La recuperación por correo no está configurada en esta versión.</string>
+    <string name="support_channel_unavailable">Canal de soporte no configurado.</string>
+    <string name="support_email_label">Contactar por correo</string>
+    <string name="support_whatsapp_label">Contactar por WhatsApp</string>
+    <!-- Solo contactos públicos del proyecto. Vacío significa desactivado. -->
+    <string name="support_email" translatable="false"></string>
+    <string name="support_whatsapp" translatable="false"></string>
+</resources>
